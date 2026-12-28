@@ -110,7 +110,7 @@ The CodeBuild job's log is in the log group that the `DeploymentLogs` output nam
 
 When the stack reaches `CREATE_COMPLETE`, open its **Outputs** tab.
 
-![CloudFormation outputs of the Coder Community Edition stack](../../../images/platforms/aws/marketplace-output.png)
+![CloudFormation outputs of the Coder Community Edition stack](../../../images/platforms/aws/marketplace-output-2027.png)
 
 1. Copy the password from the Secrets Manager secret in the `CoderAdminPasswordSecretArn` output.
 1. Open the `CoderURL` output.
